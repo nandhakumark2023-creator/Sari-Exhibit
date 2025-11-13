@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Exhibition Invitation | Saree Exhibit</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<style>
+    :root {
+  --bg: #f5f7fb;
+  --card: #ffffff;
+  --primary: #1d46c1;
+  --primary-dark: #0b2d7a;
+  --muted: #5f6368;
+  --radius: 14px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: #222;
+  line-height: 1.6;
+}
+
+header.navbar {
+  background: #fff;
+  border-bottom: 1px solid #e0e0e0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  gap: 40px;
+  padding: 16px 0;
+}
+
+nav a {
+  color: #333;
+  text-decoration: none;
+  font-weight: 500;
+  padding-bottom: 4px;
+}
+
+nav a.active,
+nav a:hover {
+  color: var(--primary);
+  border-bottom: 2px solid var(--primary);
+}
+
+.invite-hero {
+  text-align: center;
+  padding: 40px 20px;
+  background: linear-gradient(to bottom right, #eef2ff, #ffffff);
+}
+
+.invite-hero h1 {
+  color: var(--primary);
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.invite-card {
+  background: var(--card);
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: left;
+  padding: 30px;
+  border-radius: var(--radius);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.invite-card h2 {
+  color: var(--primary);
+  border-left: 4px solid var(--primary);
+  padding-left: 10px;
+  margin-bottom: 16px;
+}
+
+.invite-card a {
+  color: var(--primary);
+  text-decoration: underline;
+}
+
+.invite-card ul {
+  margin: 15px 0 15px 25px;
+}
+
+.hero {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.hero-image {
+  width: 1200px;
+  height: 600px;
+  border-radius: var(--radius);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+
+.contact-section {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 40px 20px;
+}
+
+.contact-card {
+  background: var(--card);
+  padding: 25px;
+  border-radius: var(--radius);
+  width: 350px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.contact-link {
+  display: block;
+  color: var(--primary);
+  font-weight: 600;
+  font-size: 1.1rem;
+  text-decoration: none;
+}
+
+.whatsapp-btn {
+  display: inline-block;
+  background: var(--primary);
+  color: #fff;
+  text-decoration: none;
+  padding: 12px 20px;
+  border-radius: var(--radius);
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+.whatsapp-btn:hover {
+  background: var(--primary-dark);
+}
+
+.visit {
+      background: linear-gradient(180deg, #2a66cb 0%, #174aa6 100%);
+      color: #fff;
+      border-radius: var(--radius);
+      padding: 28px;
+      text-align: center;
+      max-width: 900px;
+      margin: 30px auto;
+    }
+
+    .visit h3 {
+      margin-bottom: 8px;
+      font-size: 1.6rem;
+    }
+
+    .visit p {
+      margin: 6px 0;
+      font-weight: 600;
+    }
+
+    @media (max-width: 920px) {
+      .two-col,
+      .contributors {
+        grid-template-columns: 1fr;
+      }
+    }
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+</style>
+<body>
+  <header class="navbar">
+    <nav>
+      <ul>
+        <li><a href="aboutmuseum.html" class="nav-btn">About the Museum</a></li>
+        <li><a href="invitation.html" class="active">Exhibition Invitation</a></li>
+        <li><a href="artist.html" class="nav-btn">Featured Artists</a></li>
+        </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="invite-hero">
+      <h1>You Are Invited</h1>
+      <div class="invite-card">
+       
+       
+        <p>
+         This is an invitation to participate in a sari exhibit at the Asian Art Museum in San Francisco on March 1–12, 2026.
+
+The museum is a beloved institution located in a classical building in the heart of San Francisco, anchoring one side of the grand Civic Center Plaza at San Francisco's City Hall.
+
+A major component of the exhibit will be a curated collection of approximately 20 newly handcrafted saris featuring original art by India's top contemporary artists.
+
+As The New York Times recently noted in its review of 'The New York Sari' exhibition at the New York Historical Museum, the sari is far more than fashion — it is a symbol of individuality, ideology, and continuity. Our exhibit builds upon that thought, presenting the sari as a living canvas.
+
+The show will also feature a collection of saris contributed by approximately 20 iconic Indian women — just one sari from each of their personal sari collections, displayed along with their personal story about the saree.
+
+      
+      </div>
+    </section>
+
+     <section class="hero">
+     
+      <img src="museum image\stairs museum.jpg" alt="Asian Art Museum Building" class="hero-image" />
+    </section>
+
+<section class="invite-hero">
+           <div class="invite-card">
+        <h2>The about Saree Exhibit</h2>
+       
+        <p>
+          The sari exhibit will be in the two-story lobby of the museum, where all visitors walk through.
+Displays will be organized at the upper level, in ten alcoves separated by pillars, reached by a
+grand staircase. Additional context and story-telling will be positioned along the staircase.
+
+As The New York Times recently noted in its review of “The New York Sari” exhibition at the
+New York Historical Museum, the sari is far more than fashion — it is a symbol of individuality,
+ideology, and continuity. Our exhibit builds upon that thought, presenting the sari as a living
+canvas.
+
+      
+
+      
+      </div>
+    </section>
+      
+
+   
+
+    <section class="contact-section">
+      <div class="contact-card">
+        <h3>📞 Contact Us</h3>
+        <p>For inquiries and information:</p>
+        <a href="tel:+14082307719" class="contact-link">+1 (408) 230-7719</a>
+      </div>
+
+      <div class="contact-card">
+        <h3>💬 WhatsApp Us</h3>
+        <p>Chat with us instantly:</p>
+        <a
+          href="https://wa.me/+14082307719"
+          target="_blank"
+          class="whatsapp-btn"
+        >
+          Start WhatsApp Chat
+        </a>
+      </div>
+    </section>
+  </main>
+<section class="visit">
+      <h3>Visit Us</h3>
+      <p>March 1–12, 2026</p>
+      <p>Asian Art Museum, San Francisco</p>
+    </section>
+
+  <footer>
+    <p>© 2026 Asian Art Museum </p>
+  </footer>
+</body>
+<script>
+  // Forces navigation to reload even if clicking the same link
+  document.querySelectorAll('nav a').forEach(link => {
+    link.addEventListener('click', e => {
+      const href = link.getAttribute('href');
+      if (window.location.pathname.endsWith(href)) {
+        e.preventDefault(); // stop default no-op
+        window.location.href = href; // force reload
+      }
+    });
+  });
+</script>
+
+</html>

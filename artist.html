@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Featured Artists & Exhibit Details — Saree Exhibit | Asian Art Museum</title>
+
+  <!-- Shared Style from About the Museum -->
+  <style>
+    :root {
+      --bg: #f5f7fb;
+      --card: #ffffff;
+      --primary: #1d46c1;
+      --muted: #555;
+      --radius: 14px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: "Inter", sans-serif;
+    }
+
+    body {
+      background: var(--bg);
+      color: #222;
+      line-height: 1.6;
+    }
+
+    /* Header and nav same as About the Museum */
+    header.navbar {
+      background: #fff;
+      border-bottom: 1px solid #e0e0e0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    nav ul {
+      display: flex;
+      justify-content: center;
+      list-style: none;
+      gap: 40px;
+      padding: 16px 0;
+    }
+
+    nav a {
+      color: #333;
+      text-decoration: none;
+      font-weight: 500;
+      padding-bottom: 4px;
+    }
+
+    nav a.active,
+    nav a:hover {
+      color: var(--primary);
+      border-bottom: 2px solid var(--primary);
+    }
+
+    /* Hero section (title + date + image) */
+    .hero {
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .hero h1 {
+      color: var(--primary);
+      font-size: 2.2rem;
+      font-weight: 700;
+    }
+
+    .hero .date {
+      color: var(--primary);
+      font-size: 1.1rem;
+      margin-bottom: 24px;
+    }
+
+    .hero-image {
+      max-width: 90%;
+      border-radius: var(--radius);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+    }
+
+    /* Main content card style */
+    .content-card {
+      background: var(--card);
+      margin: 30px auto;
+      padding: 30px;
+      max-width: 900px;
+      border-radius: var(--radius);
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+    }
+
+    .content-card h2 {
+      color: var(--primary);
+      margin-bottom: 12px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: var(--muted);
+    }
+
+    /* Exhibit-specific styles (preserved from original) */
+    .section-title {
+      font-weight: 700;
+      color: var(--primary);
+      font-size: 1.6rem;
+      margin-bottom: 12px;
+    }
+
+    .lead {
+      color: #333;
+      margin-bottom: 18px;
+      font-size: 1rem;
+    }
+
+    .panel {
+      background: #eef3ff;
+      border-radius: 12px;
+      padding: 22px;
+      margin-top: 12px;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+
+    .comp {
+      background: #f0f4ff;
+      border-radius: 12px;
+      padding: 22px;
+      min-height: 110px;
+    }
+
+    .comp h4 {
+      margin: 0 0 8px;
+      color: var(--primary);
+      font-size: 1.2rem;
+      font-weight: 700;
+    }
+
+    .contributors {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    .contrib-item {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+    }
+
+    .contrib-item .name {
+      font-weight: 700;
+      color: var(--primary);
+      font-size: 1.1rem;
+    }
+
+    .contrib-item .role {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-top: 4px;
+    }
+
+    .curator {
+      background: linear-gradient(180deg, #153a8b 0%, #183a82 100%);
+      color: #fff;
+      border-radius: var(--radius);
+      padding: 36px;
+      margin: 30px auto;
+      max-width: 900px;
+    }
+
+    .visit {
+      background: linear-gradient(180deg, #2a66cb 0%, #174aa6 100%);
+      color: #fff;
+      border-radius: var(--radius);
+      padding: 28px;
+      text-align: center;
+      max-width: 900px;
+      margin: 30px auto;
+    }
+
+    .visit h3 {
+      margin-bottom: 8px;
+      font-size: 1.6rem;
+    }
+
+    .visit p {
+      margin: 6px 0;
+      font-weight: 600;
+    }
+
+    @media (max-width: 920px) {
+      .two-col,
+      .contributors {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Shared Header -->
+  <header class="navbar">
+    <nav>
+      <ul>
+        <li><a href="aboutmuseum.html" class="nav-btn">About the Museum</a></li>
+        <li><a href="invitation.html" class="nav-btn">Exhibition Invitation</a></li>
+        <li><a href="artists" class="active">Featured Artists</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Featured Artists & Exhibit Details</h1>
+    <p class="date">Celebrating Iconic Women and the Art of the Sari</p>
+    
+  </section>
+
+  <!-- Main Content -->
+  <main>
+    <section class="content-card" id="about-exhibit">
+      <h2 class="section-title">History OF Sari</h2>
+      <p class="lead">
+       <p>As The New York Times recently noted in its review of “The New York Sari” exhibition at the
+New York Historical Museum, the sari is far more than fashion — it is a symbol of individuality,
+ideology, and continuity. Our exhibit builds upon that thought, presenting the sari as a living
+canvas.
+      </p> <br>
+      <p>
+        <strong>The Comprehensive:</strong> A survey on the timeline of sari evolution, varieties of yarn,
+fabric and handcrafting techniques — curated by <strong> Piyali Ganguly, Pia Ka Ghar</strong></p><br>
+ <strong>The Personal:</strong> A collection of about 20 saris contributed by iconic sari-lovers,
+along with their recorded stories about why their sari, and saris in general, are
+meaningful to them. <strong>Shabana Azmi, Anu Hasan, Sudha Raghunathan and Anjali
+Pichai</strong> are among those who have agreed to participate in this exhibit, each
+contributing one sari from their personal collections. The sari will be returned to
+the owner after the exhibit is complete, unless we mutually agree to auction it
+with profit-sharing benefiting the owner or their designated charitable cause.
+      </p>
+       <p>The Working Sari: images of women wearing saris as a farm laborer,
+construction worker, bicycle rider, skateboarder, skier, office worker, priest,
+politician, classical dancer, and more.
+      </p> <br>
+      <p>As Decor: Thousands of sari blouses contributed by ordinary sari-lovers, each
+embroidered with their name, will round out the exhibit’s decor — curated by
+Prabha Narasimhan, Amrita.</p>
+      </div>
+    </section>
+
+  
+     <section class="content-card" id="about-exhibit">
+      <h2 class="section-title"> Sari Art</h2>
+      <p class="lead">
+       <p><strong>Sari Art:</strong> A curated collection of about 20 exquisite, newly handcrafted silk saris
+will feature original art by India’s top contemporary creatives. We commission the
+sari, provide an honorarium, as well as support and materials to enable
+hand-painting on silk, or hand-embroidery or hand-weaving by artisans under the
+direction of the artist. Saris must be ready by February 16 to enable transport to
+San Francisco in time for setting up the exhibit. After potentially touring other
+museums, the saris will be auctioned, with a minimum 50% profit sharing to the
+artist and creative team. <strong>Architect Kavitha Prasad</strong>, <strong>Art Director Thota Tharrani</strong>,
+and several acclaimed fine artists have each agreed to create a sari for this
+exhibit — curated by <strong>Vara Ramakrishnan</strong>,<strong> Lara Lakshmi</strong>.
+ 
+      </p> <br>
+      <p> <strong>The Invisible Sari:</strong> An exhibit of sari blouses worn as centerpieces of western
+outfits, with no recognizable sari at all — curated by <strong>Neel Ganguly</strong>, <strong>Pia Ka Ghar </strong>.</p><br>
+<p> <strong>Adaptive Sari Blouses:</strong> for women facing mobility issues, like elders following a
+stroke or accident — developed by <strong>Anucool</strong>.</p>
+ A fashion show of saris, presented on a weeknight and repeated on the
+weekend.
+○Various performances featuring dancers wearing saris</p>
+       
+      </div>
+    </section>
+
+
+    <section class="content-card" id="contributors">
+      <h2 class="section-title">Featured Contributors</h2>
+      <p class="lead">
+        This exhibit honors iconic women who have championed the sari through their remarkable contributions to arts, culture, technology, and society:
+      </p>
+      <div class="contributors">
+        <div>
+          <div class="contrib-item">
+            <div style="width:6px;height:46px;border-radius:3px;background:var(--primary)"></div>
+            <div>
+              <div class="name">Shabana Azmi</div>
+              <div class="role">Acclaimed actress and social activist</div>
+            </div>
+          </div>
+          <div style="height:18px"></div>
+          <div class="contrib-item">
+            <div style="width:6px;height:46px;border-radius:3px;background:var(--primary)"></div>
+            <div>
+              <div class="name">Sudha Raghunathan</div>
+              <div class="role">Carnatic vocalist and cultural ambassador</div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="contrib-item">
+            <div style="width:6px;height:46px;border-radius:3px;background:var(--primary)"></div>
+            <div>
+              <div class="name">Anu Hasan</div>
+              <div class="role">Actress and television presenter</div>
+            </div>
+          </div>
+          <div style="height:18px"></div>
+          <div class="contrib-item">
+            <div style="width:6px;height:46px;border-radius:3px;background:var(--primary)"></div>
+            <div>
+              <div class="name">Anjali Pichai</div>
+              <div class="role">Chemical engineer and advocate for women in STEM</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+   
+
+   
+    <section class="curator" id="curator">
+      <h2 class="section-title" style="color:white">Curator Information</h2>
+      <p style="color:rgba(255,255,255,0.9)">
+        This exhibition has been curated by a team of textile historians, museum professionals, and cultural experts...
+      </p>
+    </section>
+
+    
+   <footer>
+    <p>© 2026 Asian Art Museum </p>
+  </footer>
+</body>
+</html>

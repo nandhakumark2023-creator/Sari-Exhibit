@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saree Exhibit | Asian Art Museum</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<style>
+    :root {
+  --bg: #f5f7fb;
+  --card: #ffffff;
+  --primary: #1d46c1;
+  --muted: #555;
+  --radius: 14px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: #222;
+  line-height: 1.6;
+}
+
+header.navbar {
+  background: #fff;
+  border-bottom: 1px solid #e0e0e0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  gap: 40px;
+  padding: 16px 0;
+}
+
+nav a {
+  color: #333;
+  text-decoration: none;
+  font-weight: 500;
+  padding-bottom: 4px;
+}
+
+nav a.active,
+nav a:hover {
+  color: var(--primary);
+  border-bottom: 2px solid var(--primary);
+}
+
+
+
+.hero {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.hero h1 {
+  color: var(--primary);
+  font-size: 2.2rem;
+  font-weight: 700;
+}
+
+.hero .date {
+  color: var(--primary);
+  font-size: 1.1rem;
+  margin-bottom: 24px;
+}
+
+.hero-image {
+  max-width: 90%;
+  border-radius: var(--radius);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.content-card {
+  background: var(--card);
+  margin: 30px auto;
+  padding: 30px;
+  max-width: 900px;
+  border-radius: var(--radius);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+}
+
+.content-card h2 {
+  color: var(--primary);
+  margin-bottom: 12px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: var(--muted);
+}
+
+</style>
+<body>
+  <header class="navbar">
+    <nav>
+      <ul>
+        
+        <li><a href="#about" class="active">About the Museum</a></li>
+        <li><a href="invitation.html" class="nav-btn">Exhibition Invitation</a></li>
+        <li><a href="artist.html" class="nav-btn">Featured Artists</a></li>
+      </ul>
+    </nav>
+    
+
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Asian Art Museum, San Francisco</h1>
+      <p class="date">March 1-12, 2026</p>
+    
+      
+    </section>
+    <section class="content-card">
+      <h2>About the Museum</h2>
+      <p>
+        The Asian Art Museum of San Francisco is one of the most comprehensive
+        museums in the Western world devoted exclusively to Asian art and culture.
+        With a collection spanning 6,000 years of history, the museum offers
+        visitors a gateway to explore the rich artistic traditions of Asia.
+      </p>
+      <p>
+        Our mission is to bridge cultures and communities through Asian art,
+        creating a forum for exploring the past, engaging with the present, and
+        imagining the future. The museum's iconic Beaux-Arts building, originally
+        the San Francisco Public Library, was transformed into a world-class
+        facility that seamlessly blends historic grandeur with modern exhibition
+        spaces.
+      </p>
+      <p>
+        Located in the heart of San Francisco's Civic Center, the museum serves
+        as a cultural hub, bringing together diverse communities through
+        exhibitions, educational programs, and special events. The museum's
+        two-story lobby features grand staircases and elegant alcoves,
+        providing an inspiring space for our upcoming Sari Exhibit.
+      </p>
+    </section>
+
+    <section class="hero">
+     
+      <img src="museum image\exterior museum.jpg" alt="Asian Art Museum Building" class="hero-image" />
+    </section>
+
+    <section id="about" class="content-card">
+      <h2>A Museum Exhibit</h2>
+      <p>
+        The Asian Art Museum is located in a magnificent 185,000 square foot
+        classical building at Civic Center Plaza in San Francisco, directly
+        across from City Hall. This architectural masterpiece provides the
+        perfect backdrop for our extraordinary Saree Exhibit.
+      </p>
+    </section>
+
+    
+  </main>
+
+  <footer>
+    <p>© 2026 Asian Art Museum</p>
+  </footer>
+</body>
+
+<script>
+  // Forces navigation to reload even if clicking the same link
+  document.querySelectorAll('nav a').forEach(link => {
+    link.addEventListener('click', e => {
+      const href = link.getAttribute('href');
+      if (window.location.pathname.endsWith(href)) {
+        e.preventDefault(); // stop default no-op
+        window.location.href = href; // force reload
+      }
+    });
+  });
+</script>
+
+
+</html>
